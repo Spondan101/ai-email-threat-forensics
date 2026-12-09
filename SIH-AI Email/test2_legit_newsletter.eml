@@ -1,0 +1,29 @@
+Received: from o1.news.techweekly.example (o1.news.techweekly.example [8.8.4.4])
+	by mx.google.com with ESMTPS id x9y8z7; Tue, 02 Dec 2026 06:02:11 -0800 (PST)
+Authentication-Results: mx.google.com;
+	spf=pass (google.com: domain of bounce@news.techweekly.example designates 8.8.4.4 as permitted sender) smtp.mailfrom=bounce@news.techweekly.example;
+	dkim=pass header.i=@techweekly.example;
+	dmarc=pass (p=NONE) header.from=techweekly.example
+From: "Tech Weekly" <newsletter@techweekly.example>
+Reply-To: "Tech Weekly Editors" <editors@news.techweekly.example>
+To: reader@example.com
+Subject: This week in tech: 5 stories worth your time
+Date: Tue, 02 Dec 2026 19:32:00 +0530
+Message-ID: <nl-1202@techweekly.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi there,
+
+Welcome to this week's Tech Weekly newsletter. Here are the top stories:
+
+1. New open-source language models make local AI easier
+2. A look at this year's best budget laptops
+3. How small teams are shipping faster with automation
+4. Our reader survey results are in
+5. Upcoming webinars and a 20% discount on annual subscriptions
+
+Thanks for reading! You can manage your subscription preferences at any time
+from your account settings.
+
+The Tech Weekly Team

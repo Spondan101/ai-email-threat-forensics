@@ -1,0 +1,30 @@
+Received: from mail.acme-hoIdings.example (mail.acme-hoIdings.example [1.1.1.1])
+	by mx.google.com with ESMTPS id m4n5o6; Tue, 02 Dec 2026 03:20:45 -0800 (PST)
+Authentication-Results: mx.google.com;
+	spf=pass (google.com: domain of ceo@acme-hoIdings.example designates 1.1.1.1 as permitted sender) smtp.mailfrom=ceo@acme-hoIdings.example;
+	dkim=pass header.i=@acme-hoIdings.example;
+	dmarc=pass (p=NONE) header.from=acme-hoIdings.example
+From: "Rajesh Mehta (CEO)" <ceo@acme-hoIdings.example>
+Reply-To: "Rajesh Mehta" <rajesh.mehta.private@gmail.example>
+To: accounts@acme-holdings.example
+Subject: Confidential - urgent payment needed today
+Date: Tue, 02 Dec 2026 16:50:00 +0530
+Message-ID: <bec003@acme-hoIdings.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Priya,
+
+I am in a board meeting and cannot take calls. I need you to process an
+urgent wire transfer today to a new vendor. This is confidential, please do
+not discuss it with anyone else.
+
+Amount: INR 18,50,000
+Bank: First Regional Bank
+Account No: 5021 8837 4410
+IFSC: FRBL0004521
+
+Send the transfer confirmation to me by reply as soon as it is done. I will
+explain later.
+
+Rajesh
